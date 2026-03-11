@@ -1,0 +1,46 @@
+# Dataset (too large for GitHub)
+Training/
+Testing/
+*.zip
+*.tar.gz
+
+# Saved models
+*.h5
+*.pkl
+*.pb
+saved_model/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+.env/
+ENV/
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and outputs
+*.log
+logs/
+runs/
+
+# Kaggle credentials
+kaggle.json
